@@ -1,0 +1,12 @@
+[16-Feb-2026 21:59:46 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'shirini_pazi' in C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php:1537
+Stack trace:
+#0 C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php(1537): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'shirini_pazi')
+#1 C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php(1562): Database->connect()
+#2 {main}
+  thrown in C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php on line 1537
+[16-Feb-2026 22:15:58 Europe/Berlin] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown database 'shirini_pazi' in C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php:1537
+Stack trace:
+#0 C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php(1537): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'shirini_pazi')
+#1 C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php(1562): Database->connect()
+#2 {main}
+  thrown in C:\xampp\htdocs\New folder (2)\SHOPE-SWETT.php on line 1537
